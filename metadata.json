@@ -1,0 +1,6 @@
+{
+  "name": "Internet Archive Explorer",
+  "description": "A beautiful, full-featured client and AI companion for the Internet Archive and Wayback Machine. Search, play classic media, and track web history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
